@@ -75,7 +75,7 @@ export const login = async (req: Request, res: Response) => {
       username: user.username,
     })
 
-    res.json({
+    res.status(201).json({
       message: 'Login successful',
       user: {
         id: user.id,
